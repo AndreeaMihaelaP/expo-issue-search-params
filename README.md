@@ -1,0 +1,1 @@
+# expo-issue-search-params
