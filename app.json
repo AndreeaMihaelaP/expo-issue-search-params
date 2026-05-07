@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": ".expo-tmp",
-    "slug": ".expo-tmp",
+    "name": "expo-issue-search-params",
+    "slug": "expo-issue-search-params",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,7 +13,7 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.andreea1997..expo-tmp"
+      "bundleIdentifier": "com.andreea1997.expoissuesearchparams"
     },
     "android": {
       "adaptiveIcon": {
